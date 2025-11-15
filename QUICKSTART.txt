@@ -1,0 +1,80 @@
+QUICK START GUIDE
+=================
+
+STEP 1: Install Dependencies
+---------------------------
+Open Command Prompt or PowerShell and run:
+    pip install pgzero pygame
+
+STEP 2: Navigate to Game Directory
+----------------------------------
+    cd c:\Users\akaka\OneDrive\Desktop\pygame
+
+STEP 3: Run the Game
+-------------------
+    python game.py
+
+Or alternatively:
+    pgzrun game.py
+
+STEP 4: Play!
+-----------
+- Click "START GAME" to begin
+- Use LEFT/RIGHT arrows to move
+- Press SPACE to jump
+- Collect coins for points
+- Reach the green goal flag to complete the level
+- Avoid the Goblin and Golem enemies!
+
+CONTROLS SUMMARY
+================
+LEFT ARROW   - Move left
+RIGHT ARROW  - Move right
+SPACE        - Jump
+ESC          - Return to menu (during gameplay)
+
+MAIN MENU OPTIONS
+=================
+START GAME   - Begin playing
+SOUND: ON/OFF - Toggle music and sound effects
+EXIT         - Quit game
+
+GAME MECHANICS
+==============
+- Player health: 100 HP
+- Each coin: +10 points
+- Each enemy hit: -10 HP
+- Goblin: Fast, weak (takes normal damage)
+- Golem: Slow, strong (takes half damage)
+- Win condition: Reach green goal flag
+- Lose condition: Health = 0 or fall off map
+
+FEATURES
+========
+✓ Animated player (walking, idle breathing, looking around)
+✓ Animated enemies (Goblin and Golem)
+✓ Background music (menu and gameplay)
+✓ Sound effects (coin pickup, enemy collision)
+✓ Multiple platforms and enemies
+✓ Score and health tracking
+✓ Level progression system
+
+TROUBLESHOOTING
+===============
+Game won't start?
+1. Make sure Python 3.6+ is installed
+2. Verify pygame and pgzero are installed: pip list
+3. Run from the correct directory
+4. Try: python -m pgzero game.py
+
+No sound?
+1. Check that sound files exist in assets/sounds and assets/music
+2. Toggle sound on/off in the menu
+3. Make sure speakers are not muted
+
+Game is slow?
+1. Try running in fullscreen mode
+2. Close other applications
+3. Reduce screen resolution (modify WIDTH/HEIGHT in game.py)
+
+Enjoy the game! 🎮
