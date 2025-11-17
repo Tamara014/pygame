@@ -86,17 +86,17 @@ if __name__ == "__main__":
     print("Generating audio files...")
     
    
-    save_wav("assets/sounds/coin_collect.wav", create_coin_sound())
-    print("✓ Created coin_collect.wav")
+    save_wav("assets/sounds/coin_collect.wav.mp3", create_coin_sound())
+    print("✓ Created coin_collect.wav.mp3")
     
-    save_wav("assets/sounds/enemy_hit.wav", create_enemy_hit_sound())
-    print("✓ Created enemy_hit.wav")
+    save_wav("assets/sounds/enemy_hit.wav.mp3", create_enemy_hit_sound())
+    print("✓ Created enemy_hit.wav.mp3")
     
-    save_wav("assets/music/background_game.wav", create_background_music())
-    print("✓ Created background_game.wav")
+    save_wav("assets/music/background_game.wav.mp3", create_background_music())
+    print("✓ Created background_game.wav.mp3")
     
-    save_wav("assets/music/background_menu.wav", create_menu_music())
-    print("✓ Created background_menu.wav")
+    save_wav("assets/music/background_menu.wav.mp3", create_menu_music())
+    print("✓ Created background_menu.wav.mp3")
     
     print("\nAudio files generated successfully!")
     print("Place these files in the assets/sounds/ and assets/music/ directories.")
